@@ -4,9 +4,9 @@
 
 This project is based on the **Escape the Maze** AI mini project.
 
-We will implement classical AI search algorithms and the key-hunt problem using the starter code provided by the instructor.
+The project implements classical search algorithms and a key-hunt problem using the instructor’s starter framework.
 
-Main files we will work on:
+### Implementation files
 
 - `search.py`
 - `heuristics.py`
@@ -15,6 +15,17 @@ Main files we will work on:
 The remaining starter files should only be changed if absolutely necessary.
 
 ---
+
+## Run a search
+
+From the repository root, use Python 3 to compare algorithms on one maze, then try a key hunt without opening a graphics window.
+
+```bash
+python runner.py -l maze_medium --compare
+python runner.py -l keys_small -p keys -a astar -H keyhunt -q
+```
+
+The comparison lists path cost, steps, expanded nodes and time. Check the [maze layouts](mazes/) and [project report](report.pdf) when comparing two routes of equal length but different cost.
 
 ## Task Division
 
@@ -87,7 +98,7 @@ We will use three branches:
 
 ## Report
 
-The report will be written collaboratively on Overleaf.
+[Read the project report](report.pdf).
 
 Both members should contribute to:
 
